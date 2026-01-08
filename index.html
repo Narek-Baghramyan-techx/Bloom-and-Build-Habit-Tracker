@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bloom & Build Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="editModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h3>Edit Habit Name</h3>
+            <input type="text" id="editInput">
+            <div class="modal-actions">
+                <button id="cancelEdit">Cancel</button>
+                <button id="confirmEdit">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Bloom & Build</h1>
+            <p>Master your routine, one step at a time.</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="habitName" placeholder="New Habit (e.g. Meditation)">
+            <select id="habitCategory">
+                <option value="Health">Health</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+            </select>
+            <button id="addBtn">Add Habit</button>
+        </div>
+
+        <div id="habitGrid" class="grid"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
